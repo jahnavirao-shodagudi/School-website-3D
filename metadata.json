@@ -1,0 +1,6 @@
+{
+  "name": "Alderbrook Academy",
+  "description": "Interactive 3D campus tour and admissions landing page for Alderbrook Academy, an independent K-12 preparatory school.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
